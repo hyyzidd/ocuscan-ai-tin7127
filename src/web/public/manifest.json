@@ -1,0 +1,17 @@
+{
+  "name": "OcuScan AI - Skrining Penyakit Mata & Katarak",
+  "short_name": "OcuScan AI",
+  "description": "Aplikasi Multi-Platform Deteksi Katarak & Penyakit Mata menggunakan Model ONNX CNN Terkompresi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07111c",
+  "theme_color": "#0ea5e9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
