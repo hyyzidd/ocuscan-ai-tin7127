@@ -1,0 +1,35 @@
+{
+  "name": "ocuscan-ai",
+  "version": "1.0.0",
+  "description": "OcuScan AI: Multi-Platform Medical Eye & Cataract Image Diagnostics using Quantized ONNX CNN (TIN7127 Kecerdasan Buatan)",
+  "main": "src/api/server.js",
+  "scripts": {
+    "prepare-data": "node src/ml/generate_dataset.js",
+    "train": "node src/ml/train_and_optimize.js",
+    "evaluate": "node src/eval/benchmark.js",
+    "api": "node src/api/server.js",
+    "desktop": "node src/desktop/cli.js",
+    "start:all": "node scripts/start_all.js",
+    "build:apk": "powershell -ExecutionPolicy Bypass -File mobile-android/build_apk.ps1",
+    "test": "node tests/verify_all.js"
+  },
+  "keywords": [
+    "smart-healthcare",
+    "medical-imaging",
+    "cataract-detection",
+    "cnn",
+    "onnx",
+    "quantization",
+    "multi-platform",
+    "artificial-intelligence"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "onnxruntime-node": "^1.20.1",
+    "onnxruntime-web": "^1.20.1",
+    "pngjs": "^7.0.0",
+    "protobufjs": "^7.4.0"
+  }
+}
